@@ -20,7 +20,7 @@ uvicorn app.main:app --reload --env-file .env
 - **Admin panel: http://127.0.0.1:8000/admin**
 - API hujjatlari: http://127.0.0.1:8000/docs
 
-Admin akkaunt (seed.py yaratadi): `+998900000000` / `admin123`.
+Admin akkaunt (seed.py yaratadi): o‘rnatish vaqtida yaratiladi.
 **Parolni o'zgartirish:** `python seed.py` ni birinchi marta ishga tushirishdan OLDIN
 `seed.py` oxiridagi `admin123` ni o'z parolingizga almashtiring.
 
