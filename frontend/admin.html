@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Akcha Burger — boshqaruv paneli</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="/static/admin.css">
+  <link rel="icon" href="/static/img/logo.png">
+</head>
+<body>
+  <!-- Kirish -->
+  <section id="login-view" class="login-view" hidden>
+    <form class="login-card" id="login-form">
+      <div class="login-brand">Akcha Burger</div>
+      <h1>Boshqaruv paneli</h1>
+      <p class="muted" id="login-note">Admin akkaunti bilan kiring.</p>
+      <label class="field"><span>Telefon</span><input name="phone" type="tel" required autocomplete="username" placeholder="+998 90 000 00 00"></label>
+      <label class="field"><span>Parol</span><input name="password" type="password" required autocomplete="current-password"></label>
+      <button class="btn dark block">Kirish</button>
+      <a class="back-link" href="/">Saytga qaytish</a>
+    </form>
+  </section>
+
+  <!-- Panel -->
+  <div id="shell" class="shell" hidden>
+    <aside class="side" id="side">
+      <div class="side-brand"><img src="/static/img/logo.png" alt="" style="height:26px;vertical-align:middle"> Akcha Burger <small>admin</small></div>
+      <nav id="nav" aria-label="Bo'limlar"></nav>
+      <div class="side-foot">
+        <div class="who" id="who"></div>
+        <a href="/" target="_blank" rel="noopener">Saytni ochish</a>
+        <button id="logout" class="linkish">Chiqish</button>
+      </div>
+    </aside>
+    <div class="scrim" id="scrim" hidden></div>
+    <div class="main">
+      <header class="topbar">
+        <button class="menu-btn" id="menu-btn" aria-label="Menyu">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+        <h1 id="page-title"></h1>
+        <div class="top-actions" id="top-actions"></div>
+      </header>
+      <div class="content" id="view"></div>
+    </div>
+  </div>
+
+  <div id="modal-root"></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="/static/admin.js"></script>
+</body>
+</html>

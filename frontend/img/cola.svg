@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 356" role="img" aria-label="Cola"><defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4F5EC"/><stop offset="1" stop-color="#E6E9DA"/></linearGradient>
+<linearGradient id="tort" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3D48F"/><stop offset="1" stop-color="#DDAE5C"/></linearGradient>
+<linearGradient id="bun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2BF6B"/><stop offset="1" stop-color="#D98F3C"/></linearGradient>
+<linearGradient id="cup" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F2F2F2"/><stop offset=".5" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E2E2E2"/></linearGradient>
+</defs><rect width="480" height="356" fill="url(#bg)"/><ellipse cx="240" cy="300" rx="90" ry="16" fill="#0E3B2E" opacity=".13"/><g transform="translate(240 190) scale(1.35)">
+      <rect x="10" y="-112" width="8" height="52" rx="3" fill="#FFB81C" transform="rotate(14 14 -60)"/>
+      <path d="M-40 -64 h80 l-9 138 h-62z" fill="url(#cup)"/>
+      <path d="M-37 -26 h74 l-3 52 h-68z" fill="#D8321F"/>
+      <path d="M-26 -8 q26 -14 52 0" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" opacity=".9"/>
+      <rect x="-46" y="-78" width="92" height="18" rx="9" fill="#0E3B2E"/></g></svg>

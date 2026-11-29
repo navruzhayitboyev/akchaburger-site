@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Akcha Burger</title>
+  <meta name="theme-color" content="#0E3B2E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="icon" href="/static/img/logo.png">
+</head>
+<body>
+  <header class="site-header" id="header">
+    <div class="wrap bar">
+      <a class="brand" href="#/" aria-label="Akcha Burger">
+   <img class="mark" src="/static/img/logo.png" alt="">
+        <span class="word">Akcha Burger</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main">
+        <a href="#/" data-route="/" data-i18n="nav_menu"></a>
+        <a href="#/branches" data-route="/branches" data-i18n="nav_branches"></a>
+        <a href="#/orders" id="nav-orders" data-route="/orders" data-i18n="nav_orders" hidden></a>
+        <a href="/admin" id="nav-admin" data-i18n="nav_admin" hidden></a>
+      </nav>
+
+      <div class="tools">
+        <a class="phone" id="hdr-phone" href="#/"></a>
+        <div class="language-dropdown">
+          <button class="lang-trigger" id="langTrigger" type="button"
+                  aria-haspopup="listbox" aria-expanded="false">
+            <img id="selectedFlag" src="https://flagcdn.com/24x18/uz.png" alt="" width="24" height="18">
+            <span id="selectedLang">O'zbekcha</span>
+            <span class="lang-chevron" aria-hidden="true">⌄</span>
+          </button>
+          <div class="lang-menu" id="langMenu" role="listbox" aria-label="Choose language">
+            <button class="lang-option" type="button" data-lang="uz" role="option" aria-selected="true">
+              <img src="https://flagcdn.com/24x18/uz.png" alt="" width="24" height="18"> O'zbekcha
+            </button>
+            <button class="lang-option" type="button" data-lang="ru" role="option" aria-selected="false">
+              <img src="https://flagcdn.com/24x18/ru.png" alt="" width="24" height="18"> Русский
+            </button>
+            <button class="lang-option" type="button" data-lang="en" role="option" aria-selected="false">
+              <img src="https://flagcdn.com/24x18/gb.png" alt="" width="24" height="18"> English
+            </button>
+          </div>
+        </div>
+        <a href="#/login" class="link-btn" id="nav-login" data-i18n="nav_login"></a>
+        <button class="link-btn" id="nav-logout" data-i18n="nav_logout" hidden></button>
+        <button class="cart-btn" id="cart-btn" data-act="open-cart" aria-haspopup="dialog">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 7z"/><path d="M9 7V6a3 3 0 0 1 6 0v1"/></svg>
+          <span class="cart-label" data-i18n="nav_cart"></span>
+          <span class="cart-count" id="cart-count">0</span>
+          <span class="cart-total" id="cart-total"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="app"></main>
+  <footer class="site-footer" id="footer"></footer>
+
+  <div class="overlay" id="overlay" hidden></div>
+  <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-hidden="true"></aside>
+  <div class="modal" id="modal" role="dialog" aria-modal="true" hidden></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
