@@ -11,7 +11,6 @@ cd backend
 python -m venv venv
 venv\Scripts\activate           # Mac/Linux: source venv/bin/activate
 pip install -r requirements.txt
-copy .env.example .env          # Mac/Linux: cp .env.example .env   (so'ng .env ni to'ldiring)
 python seed.py                  # menyu, filiallar, bannerlar, admin akkaunt
 uvicorn app.main:app --reload --env-file .env
 ```
@@ -41,27 +40,7 @@ Faqat `is_admin` akkauntlar kira oladi. Bo'limlar:
 
 Sozlamalar saytda ham, botda ham darhol ishlaydi.
 
-## 3. Telegram bot
-
-1. @BotFather da `/newbot` qiling va tokenni oling.
-2. `bot/.env` ga yozing: `BOT_TOKEN`, `BOT_SECRET` (uzun tasodifiy qator), `ADMIN_CHAT_ID`.
-3. `bot/.env` (`.env.example` dan nusxa): `BOT_TOKEN`, `BOT_SECRET` (backenddagi bilan **bir xil**), `API_URL`.
-4. Backend ishlab turganda boshqa terminalda:
-   ```bash
-   cd bot
-   python -m venv venv && venv\Scripts\activate
-   pip install -r requirements.txt
-   python bot.py
-   ```
-
-`ADMIN_CHAT_ID` ni topish: Telegramda @userinfobot ga `/start` yozing, "Id" raqamini oling.
-O'zingiz botga ham `/start` bosing, aks holda bot sizga yozolmaydi. Bo'sh bo'lsa admin xabari yuborilmaydi.
-Yangi buyurtma (sayt yoki bot orqali) kelganda adminga Telegram xabar boradi.
-
-Bot: til tanlash, telefon (kontakt tugmasi), menyu, savat, manzil/lokatsiya, **naqd yoki karta (terminal orqali)**,
-tasdiqlash, oxirgi buyurtmalar, filiallar.
-
-## 4. Tillar
+## 3. Tillar
 
 - **Sayt:** tepadagi til tanlagich, tanlov brauzerda saqlanadi.
 - **Bot:** birinchi `/start` da til so'raladi, keyin «🌐 Til» tugmasi.
@@ -69,7 +48,7 @@ tasdiqlash, oxirgi buyurtmalar, filiallar.
   shu tilda qaytadi. Tarjima kiritilmagan bo'lsa o'zbekcha chiqadi.
 - Admin panel o'zbek tilida. Adminga boradigan Telegram xabar ham o'zbek tilida.
 
-## 5. Eslatmalar
+## 4. Eslatmalar
 
 - **Taom rasmlari:** `frontend/img/` da 9 ta original rasm bor, `python seed.py` ularni taomlarga ulaydi
   (eski bazada rasmsiz taomlarga ham qo'shadi, admin yuklagan rasmlarga tegmaydi).
@@ -86,7 +65,7 @@ tasdiqlash, oxirgi buyurtmalar, filiallar.
 - Dizayn va tuzilma EVOS kabi taom yetkazib berish saytlari uslubida, lekin brend, logotip va
   rasmlar o'zingizniki ("Lavash").
 
-## 6. Struktura
+## 5. Struktura
 
 ```
 lavash-app/
