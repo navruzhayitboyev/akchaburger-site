@@ -15,9 +15,9 @@ python seed.py                  # menyu, filiallar, bannerlar, admin akkaunt
 uvicorn app.main:app --reload --env-file .env
 ```
 
-- Sayt: http://127.0.0.1:8000
-- **Admin panel: http://127.0.0.1:8000/admin**
-- API hujjatlari: http://127.0.0.1:8000/docs
+- Sayt: http://localhost:8000
+- **Admin panel: http://localhost:8000/admin**
+- API hujjatlari: http://localhost:8000/docs
 
 Admin akkaunt (seed.py yaratadi): o‘rnatish vaqtida yaratiladi.
 **Parolni o'zgartirish:** `python seed.py` ni birinchi marta ishga tushirishdan OLDIN
